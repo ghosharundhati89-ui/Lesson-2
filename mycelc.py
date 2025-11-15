@@ -1,0 +1,10 @@
+a=5
+b=17
+print("addition=",a+b)
+print("subtraction=",b-a)
+print("multiplication=",a*b)
+print("division=",b/a)
+print("floor division=",b//a)
+print("remainder=",b%a)
+print("exponent=",a**3)
+print("square root =",16**.5)
